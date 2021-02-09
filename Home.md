@@ -52,7 +52,7 @@ and the right speaker wires go "SPKR"
 8. Install bluetooth module in enclosure,
 and slide lid on, the front should be flushish
 9. Now the setup should look something like this:
-[[images/Setup Sans Computer]]
+[[images/Setup Sans Computer.jpg]]
 
 Now you'll need to track down that phone charger you have in a drawer somewhere,  
 and plug in the speakers, you should hear some beeps.  
