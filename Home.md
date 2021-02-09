@@ -52,7 +52,7 @@ and the right speaker wires go "SPKR"
 8. Install bluetooth module in enclosure,
 and slide lid on, the front should be flushish
 9. Now the setup should look something like this:
-[[images/rig.jpg]]
+[[images/Setup Sans Computer]]
 
 Now you'll need to track down that phone charger you have in a drawer somewhere,  
 and plug in the speakers, you should hear some beeps.  
@@ -68,6 +68,12 @@ will play/pause media on your device.
 Time for proper testing: on the paired device, click this link: https://www.youtube.com/watch?v=lfgWv3ypEIY. Play it through to the end, making sure everything sounds right.  
 
 
+
+[[images/rig.jpg]]
+
+[[images/SPKL.jpg]]
+
+[[images/Module In Box.jpg]]
 
 [[images/Upcycled CB Radio Parts.jpg]]
 
